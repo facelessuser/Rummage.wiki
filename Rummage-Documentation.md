@@ -5,17 +5,38 @@
 - [General Use](Rummage-Documentation#general-use)
     - [Searching](Rummage-Documentation#searching)
     - [Configuring Search](Rummage-Documentation#configuring-search)
+        - [Regex Search](Rummage-Documentation#regex-search)
+        - [Case-Sensitivity](Rummage-Documentation#case-sensitivity)
+        - [Dot Matches Newline](Rummage-Documentation#dot-matches-newline)
+        - [Match Modes](Rummage-Documentation#match-modes)
+        - [Force UTF-8 Search](Rummage-Documentation#force-utf-8-search)
     - [Limiting Search](Rummage-Documentation#limiting-search)
+        - [File Patterns](Rummage-Documentation#file-patterns)
+        - [Exclude Folders](Rummage-Documentation#exclude-folders)
+        - [Limit by File Size](Rummage-Documentation#limit-by-file-size)
+        - [Limit by File Times](Rummage-Documentation#limit-by-file-times)
+        - [Subfolders](Rummage-Documentation#subfolders)
+        - [Hidden Files](Rummage-Documentation#hidden-files)
+        - [Binary files](Rummage-Documentation#binary-files)
     - [Regex Help](Rummage-Documentation#regex-help)
+        - [Test Regex](Rummage-Documentation#test-regex)
+        - [Save Regex](Rummage-Documentation#save-regex)
+        - [Load Regex](Rummage-Documentation#load-regex)
     - [Hiding the Limit Panel](Rummage-Documentation#hiding-the-limit-panel)
     - [Export Search Results](Rummage-Documentation#export-search-results)
 - [Preferences](Rummage-Documentation#preferences)
+    - [Editor](Rummage-Documentation#editor)
+    - [Single Instance](Rummage-Documentation#single-instance)
+    - [Enable Debug Logging](Rummage-Documentation#enable-debug-logging)
+    - [Change Languages](Rummage-Documentation#change-languages)
+    - [Notifications](Rummage-Documentation#notifications)
+    - [History](Rummage-Documentation#history)
 - [Command Line Arguments](Rummage-Documentation#command-line-arguments)
 - [Building](Rummage-Documentation#building)
     - [Dependencies](Rummage-Documentation#dependencies)
-    - [OSX](Rummage-Documentation#osx)
-    - [Windows](Rummage-Documentation#windows)
-    - [Linux](Rummage-Documentation#linux)
+        - [Building on OSX](Rummage-Documentation#building-on-osx)
+        - [Building on Windows](Rummage-Documentation#building-on-windows)
+        - [Building on Linux](Rummage-Documentation#building-on-linux)
 - [Credits](Rummage-Documentation#credits)
 
 # About
@@ -91,7 +112,7 @@ When performing searches, subfolders can be ignored or searched by toggling the 
 ### Hidden Files
 Hidden files can be ignored or searched by toggling the `Include hidden` checkbox.
 
-### Binary files
+### Binary Files
 Search binary files by toggling the `Include binary files` checkbox.
 
 ## Regex Help
@@ -148,14 +169,14 @@ After building, binaries will be found in the `dist` folder in your project.
 - Must have PyWin32 on Windows
 - Growl if growl notifications are desired (but not needed for building)
 
-### OSX
+### Building on OSX
 #### Notes:
 - Update OSX python to at least 2.7.3 (built-in OSX python seems incomplete and did not work with pyinstaller...at least when I initially tried.  Upgrading doesn't hurt).  I think I just downloaded the Python 2.7.3 dmg installed and changed the PATH to point to the new version after installation (don't quite remember the details now; should update with more specific instructions).
 
 #### Build:
 `python build.py -c Rummage`
 
-### Windows
+### Building on Windows
 #### Notes
 - Use Python version 2.7.3.1 or hopefully later (if using portable python, use 2.7.3.1 only.  Pyinstaller seems to not work with later versions.)
 - Should have wxpython 2.9.4.0 (Portable Python 2.7.3.1 comes with a slightly older 2.9.X verison, but it seems compatible)
@@ -164,7 +185,7 @@ After building, binaries will be found in the `dist` folder in your project.
 #### Build:
 `python build.py -c Rummage` or `python build.py -cp Rummage` if using portable python
 
-### Linux
+### Building on Linux
 #### Notes
 - Notify OSD support is lost when compiling.  There seems to be a dependency issue currently when trying to include Ubuntu's `pynotify` module that taps into Notify OSD
 - WxPython 2.8 and 2.9 have been tested on Ubuntu, but 2.9.4 is recommended
