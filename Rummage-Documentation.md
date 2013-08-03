@@ -40,24 +40,65 @@ Rummage is a grep like search utility that is cross platform for Windows, OSX, a
 TODO
 
 # General Use
-Rummage is pretty easy to use:
+Configure the search, press the search button, and the results will be loaded in the appropriate tabs.  Result data are output in two ways:
 
-- select your directory to search (you can also enter a file name):
-- configure search options and search limiting options
-- press search
+- **Files**: Lists the files with number of matches and some of the file attributes.  Double clicking an entry will open the file at the first match instance in your editor (if you have configured Rummage to use your editor).
+- **Content**: Lists the line numbers on which the match was found, number of matches on line, and the content of said line.  Double clicking will open the match at the line in your editor (if you have configured Rummage to use your editor).
 
-You can search in regex or literal.
+## Searching
+Browse for a folder in the `where` input and enter a search phrase in the `what` input.  Afterwards, press the `search` button or you can press `enter`.  If a single file is all that is to be searched, that file path can be entered in the `where` path as well.
 
-"Files which match" and "Exclude dirs" settings can be configured with regex or wildcard searches. When using wildcard searches, you can add entries that are separated with `|` to have multiple entires. You can add wildcard entries that start with `-` to do the opposite: `*.*|-*.txt` would search all files, but exclude txt files.
+## Configuring Search
+To use regex search, check the `Search with regex` checkbox.
 
-Rummage will keep a history of your last configuration between sessions.  It will also keep a history of the last 20 configurations of search, file search, etc.
+To configure case sensitivity, check the `Search case-sensitivity` checkbox.
 
-Rummage has the ability to save and load commonly used regex.  It also has a simple regex tester to help you sort out complicated regex.
+In regex search, to have the dot match newlines, check the `Dot matches newline` checkbox.
 
-It displays results in two ways:
+If context of each line is not desired or needed, check the `Count only` checkbox to only get the match count, or check the `Boolean match` checkbox to look for first match only in a file.  These will increase the speed of the search.
 
-- Files: Lists the files with matches and some of the file attributes.  Double clicking an entry will open the file at the first match instance in your editor (if you have configured Rummage to use your editor).
-- Content: Lists the line numbers on which the match was found, number of matches on line, and the content of said line.  Double clicking will open the match at the line in your editor (if you have configured Rummage to use your editor).
+When searching the files, the content of the files can be forced to be searched as UTF-8 by selecting the `Treat all as UTF-8` checkbox.  Any chars that are unrecognized will be replaced.
+
+## Limiting Search
+### File Patterns
+The files to be searched can limited by configuring the file search pattern in the `Files which match` input.  By default it uses a wild card pattern search.  If a certain file pattern is to be excluded in wild card mode, the pattern can be preceded with a `-` symbol.  For example, the following pattern will search all file extensions except `.txt` files: `*.*|-*.txt`. If a regex file pattern is desired, the `Regex` checkbox can be selected.
+
+### Exclude Folders
+When searching a directory tree, folders matching a pattern can be ignored using the `Exclude folders` input.  By default, the `Exclude folders` input uses wild card mode. If a certain file pattern is to be excluded in wild card mode, the pattern can be preceded with a `-` symbol.  If a regex file pattern is desired, the `Regex` checkbox can be selected.
+
+### Limit by File Size
+The search can also be limited by the size of the file.  Just enter a size in KB in the `Size is` input, and select whether files should be `greater than`, `equal to`, or `less than` the entered size.
+
+### Limit by File Times
+Searches can also be limited by the file creation time and file modification time.  Enter a date in time in the appropriate date picker and time picker controls for the `Modified` or `Created` inputs.  Then select whether the file time should be `after`, `on`, or `before` the selected data and time.
+
+### Subfolders
+When performing searches, subfolders can be ignored or searched by toggling the `Include subfolders` checkbox.
+
+### Hidden Files
+Hidden files can be ignored or searched by toggling the `Include hidden` checkbox.
+
+### Binary files
+Search binary files by toggling the `Include binary files` checkbox.
+
+## Regex Help
+### Test Regex
+Sometimes when creating complex regex, it can be helpful to test the regex pattern.  Simply press the `Regex Tester` button, and a regex tester window will open.  Enter in some test text in `Text` box and enter the regex expression in the `Regex Input` box.  The case-sensitivity and whether the dots match newlines can be configured by toggling the appropriate checkbox.
+
+### Save Regex
+Search patterns that are frequently used can be saved by pressing the `Save Search` button.  Just enter a name that the pattern will be known by and press the `Save` button in the dialog, and the search will be saved.
+
+### Load Regex
+To load saved search patterns, press the `Load Search` button.  The saved searches can be managed in the load dialog.  Saved searches can be removed or loaded from the dialog.
+
+## Hiding the Limit Panel
+For some, the `Limit Search` panel might be change very infrequently, and it might be desirable to hide the `Limit Search` panel. Under `View` in the menu the panel can be shown/hidden by selected the `Show Limit Search Panel` or `Hide Limit Search Panel` respectively.
+
+## Export Search Results
+To export the search results for use later, go to the `File->Export` in the menu and select the desired output format.  The current available export options are `HTML` and `CSV`.
+
+# Preferences
+TODO
 
 # Building
 After building, binaries will be found in the `dist` folder in your project.
