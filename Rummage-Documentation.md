@@ -110,7 +110,26 @@ For some, the `Limit Search` panel might be change very infrequently, and it mig
 To export the search results for use later, go to the `File->Export` in the menu and select the desired output format.  The current available export options are `HTML` and `CSV`.
 
 # Preferences
-TODO
+## Editor
+Click the `Change` button to bring up a the editor preference dialog.  Select the editor to use, and then add the arguments to feed the editor.  Use the following syntax to respectively set the file, line number, and column: `{$file}`, `{$line}`, `{$col}`.
+
+## Single Instance
+To launch the application as a single instance application, ensure the `Single instance` checkbox is set.  This will make sure that all new instances of the application will only allow one instance of the application.  If a second instance is launched while single instance mode is enabled, the second instance will send the file argument (if set) to the first instance, and close.
+
+## Enable Debug Logging
+In order to enable debug level logging, enable the `Enable debug logging` checkbox.  Use the `Show Log` button to show the log.
+
+## Change Languages
+To change the language used for buttons and labels etc., set the language to the desired language.
+
+## Notifications
+When a search completes, a notification is sent to the user to alert them the search has completed.  This can be enabled/disabled by toggling the `Notifiaction Popup` checkbox.  To toggle the notification sound, use the `Alert Sound` checkbox.
+
+Windows can use the native balloon tips or Growl if it is installed.  OSX uses Growl if installed.  Ubuntu uses Notify OSD (the native notification for Ubuntu).
+
+## History
+Rummage keeps a history of searches patterns, search locations, file search patterns, and folder exclude patterns for the user to reuse.  These can be cleared in the preference dialog by clicking the `Clear` button under the `History` section.
+
 
 # Building
 After building, binaries will be found in the `dist` folder in your project.
