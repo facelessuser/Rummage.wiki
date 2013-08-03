@@ -83,7 +83,7 @@ OSX provides a zip file with instructions
 
 Linux (work in progress)
 
-If a manual install was performed, the repo provides context menu support in zip files under the `exta` folder.  Just unzip and follow the included instructions.
+If a manual install was performed, the repo provides context menu support in zip files under the `extra` folder.  Just unzip and follow the included instructions.
 
 ### Additional Languages
 TODO when finally completed
