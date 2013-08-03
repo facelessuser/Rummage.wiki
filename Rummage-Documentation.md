@@ -2,6 +2,9 @@
 - [About](Rummage-Documentation#about)
 - [Feature List](Rummage-Documentation#feature-list)
 - [Installation](Rummage-Documentation#installation)
+    - [Releases](Rummage-Documentation#releases)
+    - [Manual](Rummage-Documentation#manual)
+    - [Extras](Rummage-Documentation#extras)
 - [General Use](Rummage-Documentation#general-use)
     - [Searching](Rummage-Documentation#searching)
     - [Configuring Search](Rummage-Documentation#configuring-search)
@@ -66,7 +69,24 @@ Rummage is a grep like search utility that is cross platform for Windows, OSX, a
 - Search ASCII, UTF8, UTF16 (poor detection without BOM), UTF32 with BOM (haven't really tested this), Latin-1, maybe cp1252 (Assuming it can rule out Latin-1), and it will search for ASCII strings in binary files if binary file option is enabled
 
 # Installation
-TODO
+## Releases
+Download the latest [release](https://github.com/facelessuser/Rummage/releases) for your platform and install.
+
+## Manual
+Download this repo and run the Rummage.py script directly or build yourself and install where you like.
+
+## Extras
+### Context Menu
+Windows installer automatically installs the context menu.
+
+OSX provides a zip file with instructions
+
+Linux (work in progress)
+
+If a manual install was performed, the repo provides context menu support in zip files under the `exta` folder.  Just unzip and follow the included instructions.
+
+### Additional Languages
+TODO when finally completed
 
 # General Use
 Configure the search, press the search button, and the results will be loaded in the appropriate tabs.  Result data are output in two ways:
