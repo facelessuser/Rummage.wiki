@@ -3,6 +3,13 @@
 - [Feature List](Rummage-Documentation#feature-list)
 - [Installation](Rummage-Documentation#installation)
 - [General Use](Rummage-Documentation#general-use)
+    - [Searching](Rummage-Documentation#searching)
+    - [Configuring Search](Rummage-Documentation#configuring-search)
+    - [Limiting Search](Rummage-Documentation#limiting-search)
+    - [Regex Help](Rummage-Documentation#regex-help)
+    - [Hiding the Limit Panel](Rummage-Documentation#hiding-the-limit-panel)
+    - [Export Search Results](Rummage-Documentation#export-search-results)
+- [Preferences](Rummage-Documentation#preferences)
 - [Building](Rummage-Documentation#building)
     - [Dependencies](Rummage-Documentation#dependencies)
     - [OSX](Rummage-Documentation#osx)
@@ -49,14 +56,19 @@ Configure the search, press the search button, and the results will be loaded in
 Browse for a folder in the `where` input and enter a search phrase in the `what` input.  Afterwards, press the `search` button or you can press `enter`.  If a single file is all that is to be searched, that file path can be entered in the `where` path as well.
 
 ## Configuring Search
+### Regex Search
 To use regex search, check the `Search with regex` checkbox.
 
+### Case-Sensitivity
 To configure case sensitivity, check the `Search case-sensitivity` checkbox.
 
+### Dot Matches Newline
 In regex search, to have the dot match newlines, check the `Dot matches newline` checkbox.
 
+### Match Modes
 If context of each line is not desired or needed, check the `Count only` checkbox to only get the match count, or check the `Boolean match` checkbox to look for first match only in a file.  These will increase the speed of the search.
 
+### Force UTF-8 Search
 When searching the files, the content of the files can be forced to be searched as UTF-8 by selecting the `Treat all as UTF-8` checkbox.  Any chars that are unrecognized will be replaced.
 
 ## Limiting Search
