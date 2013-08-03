@@ -10,6 +10,7 @@
     - [Hiding the Limit Panel](Rummage-Documentation#hiding-the-limit-panel)
     - [Export Search Results](Rummage-Documentation#export-search-results)
 - [Preferences](Rummage-Documentation#preferences)
+- [Command Line Arguments](Rummage-Documentation#command-line-arguments)
 - [Building](Rummage-Documentation#building)
     - [Dependencies](Rummage-Documentation#dependencies)
     - [OSX](Rummage-Documentation#osx)
@@ -130,6 +131,12 @@ Windows can use the native balloon tips or Growl if it is installed.  OSX uses G
 ## History
 Rummage keeps a history of searches patterns, search locations, file search patterns, and folder exclude patterns for the user to reuse.  These can be cleared in the preference dialog by clicking the `Clear` button under the `History` section.
 
+# Command Line Arguments
+```
+  --show_log, -l                           Open log on startup
+  --searchpath SEARCHPATH, -s SEARCHPATH   Path to search.
+  --regextool, -r                          Open just the regex tester.
+```
 
 # Building
 After building, binaries will be found in the `dist` folder in your project.
