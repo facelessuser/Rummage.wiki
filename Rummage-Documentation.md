@@ -42,6 +42,8 @@
         - [Building on Linux](Rummage-Documentation#building-on-linux)
 - [Credits](Rummage-Documentation#credits)
 
+Documentation here is outdated.  See readme for new documentation link.
+
 # About
 Rummage is a grep like search utility that is cross platform for Windows, OSX, and Ubuntu (may work for other distros, but only Ubuntu is tested).  It is coded in Python and uses WxPython 2.9 (but appears to work with 2.8 as well).  The regex engine used is Python's [re](http://docs.python.org/2/library/re.html) module with a wrapper that allows help with some unicode searches.
 
